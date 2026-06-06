@@ -1,0 +1,442 @@
+[
+    {
+        "merged": "com.univap.lume.app-debug-48:/layout_activity_unidade3licao3ex3.xml.flat",
+        "source": "com.univap.lume.app-main-50:/layout/activity_unidade3licao3ex3.xml"
+    },
+    {
+        "merged": "com.univap.lume.app-debug-48:/layout_activity_unidade1_licao1_ex4_3.xml.flat",
+        "source": "com.univap.lume.app-main-50:/layout/activity_unidade1_licao1_ex4_3.xml"
+    },
+    {
+        "merged": "com.univap.lume.app-debug-48:/mipmap-mdpi_ic_launcher_foreground.webp.flat",
+        "source": "com.univap.lume.app-main-50:/mipmap-mdpi/ic_launcher_foreground.webp"
+    },
+    {
+        "merged": "com.univap.lume.app-debug-48:/drawable_carro.png.flat",
+        "source": "com.univap.lume.app-main-50:/drawable/carro.png"
+    },
+    {
+        "merged": "com.univap.lume.app-debug-48:/drawable_to_do_list.png.flat",
+        "source": "com.univap.lume.app-main-50:/drawable/to_do_list.png"
+    },
+    {
+        "merged": "com.univap.lume.app-debug-48:/drawable_cafe.png.flat",
+        "source": "com.univap.lume.app-main-50:/drawable/cafe.png"
+    },
+    {
+        "merged": "com.univap.lume.app-debug-48:/drawable_preco.png.flat",
+        "source": "com.univap.lume.app-main-50:/drawable/preco.png"
+    },
+    {
+        "merged": "com.univap.lume.app-debug-48:/layout_activity_licoes3.xml.flat",
+        "source": "com.univap.lume.app-main-50:/layout/activity_licoes3.xml"
+    },
+    {
+        "merged": "com.univap.lume.app-debug-48:/drawable_user.png.flat",
+        "source": "com.univap.lume.app-main-50:/drawable/user.png"
+    },
+    {
+        "merged": "com.univap.lume.app-debug-48:/drawable_img_star.png.flat",
+        "source": "com.univap.lume.app-main-50:/drawable/img_star.png"
+    },
+    {
+        "merged": "com.univap.lume.app-debug-48:/drawable_porta.png.flat",
+        "source": "com.univap.lume.app-main-50:/drawable/porta.png"
+    },
+    {
+        "merged": "com.univap.lume.app-debug-48:/drawable_panela.png.flat",
+        "source": "com.univap.lume.app-main-50:/drawable/panela.png"
+    },
+    {
+        "merged": "com.univap.lume.app-debug-48:/drawable_avatar62.jpg.flat",
+        "source": "com.univap.lume.app-main-50:/drawable/avatar62.jpg"
+    },
+    {
+        "merged": "com.univap.lume.app-debug-48:/mipmap-hdpi_ic_launcher_round.webp.flat",
+        "source": "com.univap.lume.app-main-50:/mipmap-hdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "com.univap.lume.app-debug-48:/drawable_roupa.png.flat",
+        "source": "com.univap.lume.app-main-50:/drawable/roupa.png"
+    },
+    {
+        "merged": "com.univap.lume.app-debug-48:/layout_activity_unidade3licao3ex2.xml.flat",
+        "source": "com.univap.lume.app-main-50:/layout/activity_unidade3licao3ex2.xml"
+    },
+    {
+        "merged": "com.univap.lume.app-debug-48:/drawable_lua.png.flat",
+        "source": "com.univap.lume.app-main-50:/drawable/lua.png"
+    },
+    {
+        "merged": "com.univap.lume.app-debug-48:/layout_activity_unidade1licao1ex2.xml.flat",
+        "source": "com.univap.lume.app-main-50:/layout/activity_unidade1licao1ex2.xml"
+    },
+    {
+        "merged": "com.univap.lume.app-debug-48:/layout_activity_testesensorial.xml.flat",
+        "source": "com.univap.lume.app-main-50:/layout/activity_testesensorial.xml"
+    },
+    {
+        "merged": "com.univap.lume.app-debug-48:/layout_activity_unidade3licao3.xml.flat",
+        "source": "com.univap.lume.app-main-50:/layout/activity_unidade3licao3.xml"
+    },
+    {
+        "merged": "com.univap.lume.app-debug-48:/drawable_avatar32.jpg.flat",
+        "source": "com.univap.lume.app-main-50:/drawable/avatar32.jpg"
+    },
+    {
+        "merged": "com.univap.lume.app-debug-48:/layout_activity_avatar.xml.flat",
+        "source": "com.univap.lume.app-main-50:/layout/activity_avatar.xml"
+    },
+    {
+        "merged": "com.univap.lume.app-debug-48:/drawable_rua.png.flat",
+        "source": "com.univap.lume.app-main-50:/drawable/rua.png"
+    },
+    {
+        "merged": "com.univap.lume.app-debug-48:/drawable_dia.png.flat",
+        "source": "com.univap.lume.app-main-50:/drawable/dia.png"
+    },
+    {
+        "merged": "com.univap.lume.app-debug-48:/drawable_chuva.png.flat",
+        "source": "com.univap.lume.app-main-50:/drawable/chuva.png"
+    },
+    {
+        "merged": "com.univap.lume.app-debug-48:/raw_audio3.mp3.flat",
+        "source": "com.univap.lume.app-main-50:/raw/audio3.mp3"
+    },
+    {
+        "merged": "com.univap.lume.app-debug-48:/drawable_banana.png.flat",
+        "source": "com.univap.lume.app-main-50:/drawable/banana.png"
+    },
+    {
+        "merged": "com.univap.lume.app-debug-48:/mipmap-xxhdpi_ic_launcher_round.webp.flat",
+        "source": "com.univap.lume.app-main-50:/mipmap-xxhdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "com.univap.lume.app-debug-48:/drawable_gato.png.flat",
+        "source": "com.univap.lume.app-main-50:/drawable/gato.png"
+    },
+    {
+        "merged": "com.univap.lume.app-debug-48:/mipmap-xxhdpi_ic_launcher_foreground.webp.flat",
+        "source": "com.univap.lume.app-main-50:/mipmap-xxhdpi/ic_launcher_foreground.webp"
+    },
+    {
+        "merged": "com.univap.lume.app-debug-48:/drawable_lume_fundobranco.jpg.flat",
+        "source": "com.univap.lume.app-main-50:/drawable/lume_fundobranco.jpg"
+    },
+    {
+        "merged": "com.univap.lume.app-debug-48:/mipmap-xxxhdpi_ic_launcher_foreground.webp.flat",
+        "source": "com.univap.lume.app-main-50:/mipmap-xxxhdpi/ic_launcher_foreground.webp"
+    },
+    {
+        "merged": "com.univap.lume.app-debug-48:/drawable_janela.png.flat",
+        "source": "com.univap.lume.app-main-50:/drawable/janela.png"
+    },
+    {
+        "merged": "com.univap.lume.app-debug-48:/drawable_menino.png.flat",
+        "source": "com.univap.lume.app-main-50:/drawable/menino.png"
+    },
+    {
+        "merged": "com.univap.lume.app-debug-48:/layout_activity_unidade1licao1ex4_2.xml.flat",
+        "source": "com.univap.lume.app-main-50:/layout/activity_unidade1licao1ex4_2.xml"
+    },
+    {
+        "merged": "com.univap.lume.app-debug-48:/drawable_bolo.png.flat",
+        "source": "com.univap.lume.app-main-50:/drawable/bolo.png"
+    },
+    {
+        "merged": "com.univap.lume.app-debug-48:/layout_activity_aboutlicoes.xml.flat",
+        "source": "com.univap.lume.app-main-50:/layout/activity_aboutlicoes.xml"
+    },
+    {
+        "merged": "com.univap.lume.app-debug-48:/layout_activity_unidade3licao3ex4_2.xml.flat",
+        "source": "com.univap.lume.app-main-50:/layout/activity_unidade3licao3ex4_2.xml"
+    },
+    {
+        "merged": "com.univap.lume.app-debug-48:/mipmap-hdpi_ic_launcher.webp.flat",
+        "source": "com.univap.lume.app-main-50:/mipmap-hdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "com.univap.lume.app-debug-48:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "com.univap.lume.app-main-50:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.univap.lume.app-debug-48:/drawable_avatar22.jpg.flat",
+        "source": "com.univap.lume.app-main-50:/drawable/avatar22.jpg"
+    },
+    {
+        "merged": "com.univap.lume.app-debug-48:/raw_audio2.mp3.flat",
+        "source": "com.univap.lume.app-main-50:/raw/audio2.mp3"
+    },
+    {
+        "merged": "com.univap.lume.app-debug-48:/layout_activity_register.xml.flat",
+        "source": "com.univap.lume.app-main-50:/layout/activity_register.xml"
+    },
+    {
+        "merged": "com.univap.lume.app-debug-48:/layout_activity_unidade3licao3ex2_2.xml.flat",
+        "source": "com.univap.lume.app-main-50:/layout/activity_unidade3licao3ex2_2.xml"
+    },
+    {
+        "merged": "com.univap.lume.app-debug-48:/drawable_onibus.png.flat",
+        "source": "com.univap.lume.app-main-50:/drawable/onibus.png"
+    },
+    {
+        "merged": "com.univap.lume.app-debug-48:/layout_activity_unidade3licao3ex1_2.xml.flat",
+        "source": "com.univap.lume.app-main-50:/layout/activity_unidade3licao3ex1_2.xml"
+    },
+    {
+        "merged": "com.univap.lume.app-debug-48:/layout_activity_stoplicoesabout.xml.flat",
+        "source": "com.univap.lume.app-main-50:/layout/activity_stoplicoesabout.xml"
+    },
+    {
+        "merged": "com.univap.lume.app-debug-48:/drawable_ic_launcher_background.xml.flat",
+        "source": "com.univap.lume.app-main-50:/drawable/ic_launcher_background.xml"
+    },
+    {
+        "merged": "com.univap.lume.app-debug-48:/drawable_agua.png.flat",
+        "source": "com.univap.lume.app-main-50:/drawable/agua.png"
+    },
+    {
+        "merged": "com.univap.lume.app-debug-48:/layout_activity_unidade1licao1ex4.xml.flat",
+        "source": "com.univap.lume.app-main-50:/layout/activity_unidade1licao1ex4.xml"
+    },
+    {
+        "merged": "com.univap.lume.app-debug-48:/mipmap-xxxhdpi_ic_launcher.webp.flat",
+        "source": "com.univap.lume.app-main-50:/mipmap-xxxhdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "com.univap.lume.app-debug-48:/layout_activity_mapeartea.xml.flat",
+        "source": "com.univap.lume.app-main-50:/layout/activity_mapeartea.xml"
+    },
+    {
+        "merged": "com.univap.lume.app-debug-48:/layout_activity_unidade2_1.xml.flat",
+        "source": "com.univap.lume.app-main-50:/layout/activity_unidade2_1.xml"
+    },
+    {
+        "merged": "com.univap.lume.app-debug-48:/layout_activity_unidade3licao3ex4.xml.flat",
+        "source": "com.univap.lume.app-main-50:/layout/activity_unidade3licao3ex4.xml"
+    },
+    {
+        "merged": "com.univap.lume.app-debug-48:/drawable_img_stop.png.flat",
+        "source": "com.univap.lume.app-main-50:/drawable/img_stop.png"
+    },
+    {
+        "merged": "com.univap.lume.app-debug-48:/layout_activity_unidade1licao1ex4_4.xml.flat",
+        "source": "com.univap.lume.app-main-50:/layout/activity_unidade1licao1ex4_4.xml"
+    },
+    {
+        "merged": "com.univap.lume.app-debug-48:/drawable_mae.png.flat",
+        "source": "com.univap.lume.app-main-50:/drawable/mae.png"
+    },
+    {
+        "merged": "com.univap.lume.app-debug-48:/layout_activity_unidade1licao1ex1.xml.flat",
+        "source": "com.univap.lume.app-main-50:/layout/activity_unidade1licao1ex1.xml"
+    },
+    {
+        "merged": "com.univap.lume.app-debug-48:/mipmap-xhdpi_ic_launcher_foreground.webp.flat",
+        "source": "com.univap.lume.app-main-50:/mipmap-xhdpi/ic_launcher_foreground.webp"
+    },
+    {
+        "merged": "com.univap.lume.app-debug-48:/mipmap-hdpi_ic_launcher_foreground.webp.flat",
+        "source": "com.univap.lume.app-main-50:/mipmap-hdpi/ic_launcher_foreground.webp"
+    },
+    {
+        "merged": "com.univap.lume.app-debug-48:/drawable_play.png.flat",
+        "source": "com.univap.lume.app-main-50:/drawable/play.png"
+    },
+    {
+        "merged": "com.univap.lume.app-debug-48:/drawable_arroz.png.flat",
+        "source": "com.univap.lume.app-main-50:/drawable/arroz.png"
+    },
+    {
+        "merged": "com.univap.lume.app-debug-48:/xml_data_extraction_rules.xml.flat",
+        "source": "com.univap.lume.app-main-50:/xml/data_extraction_rules.xml"
+    },
+    {
+        "merged": "com.univap.lume.app-debug-48:/drawable_chave.png.flat",
+        "source": "com.univap.lume.app-main-50:/drawable/chave.png"
+    },
+    {
+        "merged": "com.univap.lume.app-debug-48:/drawable_caneta.png.flat",
+        "source": "com.univap.lume.app-main-50:/drawable/caneta.png"
+    },
+    {
+        "merged": "com.univap.lume.app-debug-48:/drawable_escola.png.flat",
+        "source": "com.univap.lume.app-main-50:/drawable/escola.png"
+    },
+    {
+        "merged": "com.univap.lume.app-debug-48:/drawable_avatar12.jpg.flat",
+        "source": "com.univap.lume.app-main-50:/drawable/avatar12.jpg"
+    },
+    {
+        "merged": "com.univap.lume.app-debug-48:/layout_activity_unidade2.xml.flat",
+        "source": "com.univap.lume.app-main-50:/layout/activity_unidade2.xml"
+    },
+    {
+        "merged": "com.univap.lume.app-debug-48:/drawable_sol.png.flat",
+        "source": "com.univap.lume.app-main-50:/drawable/sol.png"
+    },
+    {
+        "merged": "com.univap.lume.app-debug-48:/drawable_notes.png.flat",
+        "source": "com.univap.lume.app-main-50:/drawable/notes.png"
+    },
+    {
+        "merged": "com.univap.lume.app-debug-48:/drawable_suco.png.flat",
+        "source": "com.univap.lume.app-main-50:/drawable/suco.png"
+    },
+    {
+        "merged": "com.univap.lume.app-debug-48:/drawable_pai.png.flat",
+        "source": "com.univap.lume.app-main-50:/drawable/pai.png"
+    },
+    {
+        "merged": "com.univap.lume.app-debug-48:/layout_activity_login.xml.flat",
+        "source": "com.univap.lume.app-main-50:/layout/activity_login.xml"
+    },
+    {
+        "merged": "com.univap.lume.app-debug-48:/drawable_banco.png.flat",
+        "source": "com.univap.lume.app-main-50:/drawable/banco.png"
+    },
+    {
+        "merged": "com.univap.lume.app-debug-48:/drawable_brain.png.flat",
+        "source": "com.univap.lume.app-main-50:/drawable/brain.png"
+    },
+    {
+        "merged": "com.univap.lume.app-debug-48:/mipmap-xxxhdpi_ic_launcher_round.webp.flat",
+        "source": "com.univap.lume.app-main-50:/mipmap-xxxhdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "com.univap.lume.app-debug-48:/drawable_fogo.png.flat",
+        "source": "com.univap.lume.app-main-50:/drawable/fogo.png"
+    },
+    {
+        "merged": "com.univap.lume.app-debug-48:/drawable_bg_degrade.xml.flat",
+        "source": "com.univap.lume.app-main-50:/drawable/bg_degrade.xml"
+    },
+    {
+        "merged": "com.univap.lume.app-debug-48:/mipmap-xhdpi_ic_launcher.webp.flat",
+        "source": "com.univap.lume.app-main-50:/mipmap-xhdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "com.univap.lume.app-debug-48:/drawable_casa.png.flat",
+        "source": "com.univap.lume.app-main-50:/drawable/casa.png"
+    },
+    {
+        "merged": "com.univap.lume.app-debug-48:/drawable_ic_launcher_foreground.xml.flat",
+        "source": "com.univap.lume.app-main-50:/drawable/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "com.univap.lume.app-debug-48:/drawable_avatar42.jpg.flat",
+        "source": "com.univap.lume.app-main-50:/drawable/avatar42.jpg"
+    },
+    {
+        "merged": "com.univap.lume.app-debug-48:/drawable_comida.png.flat",
+        "source": "com.univap.lume.app-main-50:/drawable/comida.png"
+    },
+    {
+        "merged": "com.univap.lume.app-debug-48:/drawable_mercado.png.flat",
+        "source": "com.univap.lume.app-main-50:/drawable/mercado.png"
+    },
+    {
+        "merged": "com.univap.lume.app-debug-48:/drawable_img_about.png.flat",
+        "source": "com.univap.lume.app-main-50:/drawable/img_about.png"
+    },
+    {
+        "merged": "com.univap.lume.app-debug-48:/drawable_sopa.png.flat",
+        "source": "com.univap.lume.app-main-50:/drawable/sopa.png"
+    },
+    {
+        "merged": "com.univap.lume.app-debug-48:/layout_activity_main.xml.flat",
+        "source": "com.univap.lume.app-main-50:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.univap.lume.app-debug-48:/drawable_noite.png.flat",
+        "source": "com.univap.lume.app-main-50:/drawable/noite.png"
+    },
+    {
+        "merged": "com.univap.lume.app-debug-48:/drawable_batata.png.flat",
+        "source": "com.univap.lume.app-main-50:/drawable/batata.png"
+    },
+    {
+        "merged": "com.univap.lume.app-debug-48:/layout_activity_unidade3licao3ex5.xml.flat",
+        "source": "com.univap.lume.app-main-50:/layout/activity_unidade3licao3ex5.xml"
+    },
+    {
+        "merged": "com.univap.lume.app-debug-48:/drawable_avatar52.jpg.flat",
+        "source": "com.univap.lume.app-main-50:/drawable/avatar52.jpg"
+    },
+    {
+        "merged": "com.univap.lume.app-debug-48:/drawable_cama.png.flat",
+        "source": "com.univap.lume.app-main-50:/drawable/cama.png"
+    },
+    {
+        "merged": "com.univap.lume.app-debug-48:/mipmap-xxhdpi_ic_launcher.webp.flat",
+        "source": "com.univap.lume.app-main-50:/mipmap-xxhdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "com.univap.lume.app-debug-48:/drawable_trabalho.png.flat",
+        "source": "com.univap.lume.app-main-50:/drawable/trabalho.png"
+    },
+    {
+        "merged": "com.univap.lume.app-debug-48:/drawable_mesa.png.flat",
+        "source": "com.univap.lume.app-main-50:/drawable/mesa.png"
+    },
+    {
+        "merged": "com.univap.lume.app-debug-48:/mipmap-mdpi_ic_launcher_round.webp.flat",
+        "source": "com.univap.lume.app-main-50:/mipmap-mdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "com.univap.lume.app-debug-48:/drawable_remedio.png.flat",
+        "source": "com.univap.lume.app-main-50:/drawable/remedio.png"
+    },
+    {
+        "merged": "com.univap.lume.app-debug-48:/drawable_cachorro.png.flat",
+        "source": "com.univap.lume.app-main-50:/drawable/cachorro.png"
+    },
+    {
+        "merged": "com.univap.lume.app-debug-48:/drawable_vovo.png.flat",
+        "source": "com.univap.lume.app-main-50:/drawable/vovo.png"
+    },
+    {
+        "merged": "com.univap.lume.app-debug-48:/layout_activity_licoes.xml.flat",
+        "source": "com.univap.lume.app-main-50:/layout/activity_licoes.xml"
+    },
+    {
+        "merged": "com.univap.lume.app-debug-48:/drawable_pao.png.flat",
+        "source": "com.univap.lume.app-main-50:/drawable/pao.png"
+    },
+    {
+        "merged": "com.univap.lume.app-debug-48:/mipmap-mdpi_ic_launcher.webp.flat",
+        "source": "com.univap.lume.app-main-50:/mipmap-mdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "com.univap.lume.app-debug-48:/drawable_dinheiro.png.flat",
+        "source": "com.univap.lume.app-main-50:/drawable/dinheiro.png"
+    },
+    {
+        "merged": "com.univap.lume.app-debug-48:/drawable_logo_lume.png.flat",
+        "source": "com.univap.lume.app-main-50:/drawable/logo_lume.png"
+    },
+    {
+        "merged": "com.univap.lume.app-debug-48:/mipmap-xhdpi_ic_launcher_round.webp.flat",
+        "source": "com.univap.lume.app-main-50:/mipmap-xhdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "com.univap.lume.app-debug-48:/xml_backup_rules.xml.flat",
+        "source": "com.univap.lume.app-main-50:/xml/backup_rules.xml"
+    },
+    {
+        "merged": "com.univap.lume.app-debug-48:/raw_audio1.mp3.flat",
+        "source": "com.univap.lume.app-main-50:/raw/audio1.mp3"
+    },
+    {
+        "merged": "com.univap.lume.app-debug-48:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "com.univap.lume.app-main-50:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "com.univap.lume.app-debug-48:/drawable_leite.png.flat",
+        "source": "com.univap.lume.app-main-50:/drawable/leite.png"
+    },
+    {
+        "merged": "com.univap.lume.app-debug-48:/drawable_sacola.png.flat",
+        "source": "com.univap.lume.app-main-50:/drawable/sacola.png"
+    }
+]

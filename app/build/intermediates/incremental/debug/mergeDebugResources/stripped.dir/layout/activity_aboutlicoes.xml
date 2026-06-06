@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/linearLayout3"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#EDEAEA"
+    android:backgroundTint="#EDEAEA">
+
+    <TextView
+        android:id="@+id/txt_mensagem11"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="A aba &quot;lições&quot; é a aba de ensino propiamente dita, dividida em unidades com números pré-definidos de lições, para ajudar ao usuário em sua alfabetização."
+        android:textAlignment="center"
+        android:textColor="#4A90E2"
+        android:textSize="20sp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.0"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.048" />
+
+    <TextView
+        android:id="@+id/txt_mensagem12"
+        android:layout_width="382dp"
+        android:layout_height="57dp"
+        android:text="Unidade 1: Sons e Letras. Lições de 1 a 3 ensinam sobre as vogais (A, E, I, O, U)."
+        android:textAlignment="viewStart"
+        android:textColor="#070707"
+        android:textSize="20sp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.448"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.304" />
+
+    <TextView
+        android:id="@+id/txt_mensagem13"
+        android:layout_width="387dp"
+        android:layout_height="47dp"
+        android:text="Unidade 2: Alfabeto Completo. Criado para introduzir a Unidade 3."
+        android:textAlignment="viewStart"
+        android:textColor="#070707"
+        android:textSize="20sp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.541"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.441" />
+
+    <TextView
+        android:id="@+id/txt_mensagem14"
+        android:layout_width="381dp"
+        android:layout_height="49dp"
+        android:text="Unidade 3: Sílabas e Introdução à Palavras. Lições de 1 a 3 ensinam sobre as sílabas em palavras curtas."
+        android:textAlignment="viewStart"
+        android:textColor="#070707"
+        android:textSize="20sp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.466"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.563" />
+
+    <TextView
+        android:id="@+id/txt_mensagem15"
+        android:layout_width="390dp"
+        android:layout_height="49dp"
+        android:text="Unidade 4: Palavras. Lições de 1 a 3 ensinam sobre palavras."
+        android:textAlignment="viewStart"
+        android:textColor="#070707"
+        android:textSize="20sp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.666"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.705" />
+
+    <TextView
+        android:id="@+id/txt_mensagem16"
+        android:layout_width="387dp"
+        android:layout_height="49dp"
+        android:text="Unidade 5: Frases Curtas. Lições de 1 a 3 ensinam sobre frases curtas."
+        android:textAlignment="viewStart"
+        android:textColor="#070707"
+        android:textSize="20sp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.583"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.821" />
+
+    <Button
+        android:id="@+id/btn_voltalicoes"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:backgroundTint="#A8E6A3"
+        android:text="Voltar para as Lições"
+        android:textColor="#101010"
+        android:textSize="20sp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.498"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.959" />
+</androidx.constraintlayout.widget.ConstraintLayout>

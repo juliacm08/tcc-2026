@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_degrade">
+
+    <LinearLayout
+        android:id="@+id/card"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_margin="24dp"
+        android:background="#CCFFFFFF"
+        android:elevation="8dp"
+        android:orientation="vertical"
+        android:padding="24dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.487">
+
+        <ImageView
+            android:id="@+id/logo"
+            android:layout_width="240dp"
+            android:layout_height="240dp"
+            android:layout_gravity="center"
+            android:layout_marginBottom="4dp"
+            android:contentDescription="@string/logo_desc"
+            android:scaleType="centerInside"
+            android:src="@drawable/logo_lume" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:layout_marginBottom="16dp"
+            android:text="@string/bem_vindo"
+            android:textColor="#4A90E2"
+            android:textSize="20sp"
+            android:textStyle="bold" />
+
+        <!-- NOME -->
+        <EditText
+            android:id="@+id/edt_nome_register"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:autofillHints="name"
+            android:backgroundTint="#4A90E2"
+            android:hint="@string/nome_usuario"
+            android:inputType="textPersonName"
+            android:padding="12dp"
+            android:textColor="#4A90E2"
+            android:textColorHint="#4A90E2" />
+
+        <!-- EMAIL -->
+        <EditText
+            android:id="@+id/edt_email_register"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:autofillHints="emailAddress"
+            android:backgroundTint="#4A90E2"
+            android:hint="@string/hint_email"
+            android:inputType="textEmailAddress"
+            android:padding="12dp"
+            android:textColor="#4A90E2"
+            android:textColorHint="#4A90E2" />
+
+        <!-- SENHA -->
+        <EditText
+            android:id="@+id/edt_senha_register"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:autofillHints="password"
+            android:backgroundTint="#4A90E2"
+            android:hint="@string/senha"
+            android:inputType="textPassword"
+            android:padding="12dp"
+            android:textColor="#4A90E2"
+            android:textColorHint="#4A90E2" />
+
+        <!-- CONFIRMAR SENHA -->
+        <EditText
+            android:id="@+id/edt_confirmar_senha_register"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:autofillHints="password"
+            android:backgroundTint="#4A90E2"
+            android:hint="@string/confirmar_senha"
+            android:inputType="textPassword"
+            android:padding="12dp"
+            android:textColor="#4A90E2"
+            android:textColorHint="#4A90E2" />
+
+        <!-- BOTÃO CADASTRAR -->
+        <Button
+            android:id="@+id/btn_registro"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:backgroundTint="#A8E6A3"
+            android:text="@string/criar_conta"
+            android:textColor="#000000" />
+
+        <Button
+            android:id="@+id/btn_ir_login"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Já tem uma conta? Faça " />
+
+    </LinearLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

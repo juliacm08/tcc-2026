@@ -1,0 +1,182 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <TextView
+        android:id="@+id/txtExplicacao32"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_margin="20dp"
+        android:gravity="center"
+        android:text="Escute os áudios e, em seguida, digite o que ouviu."
+        android:textColor="#4A90E2"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <!-- SUCO -->
+    <ImageView
+        android:id="@+id/imgSuco"
+        android:layout_width="90dp"
+        android:layout_height="90dp"
+        android:src="@drawable/suco"
+        android:scaleType="fitCenter"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/txtExplicacao32"
+        android:layout_marginStart="16dp"
+        android:layout_marginTop="24dp"/>
+
+    <Button
+        android:id="@+id/btnSuco"
+        android:layout_width="90dp"
+        android:layout_height="65dp"
+        android:backgroundTint="#A8E6A3"
+        app:icon="@drawable/play"
+        app:iconGravity="textStart"
+        app:iconSize="36dp"
+        app:iconTint="#1A1818"
+        app:layout_constraintStart_toEndOf="@id/imgSuco"
+        app:layout_constraintTop_toTopOf="@id/imgSuco"
+        android:layout_marginStart="12dp"/>
+
+    <EditText
+        android:id="@+id/edtSuco"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:hint="Digite a palavra"
+        android:textSize="18sp"
+        app:layout_constraintStart_toEndOf="@id/btnSuco"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="@id/btnSuco"
+        android:layout_marginStart="12dp"
+        android:layout_marginEnd="16dp"/>
+
+    <!-- VOVÓ -->
+    <ImageView
+        android:id="@+id/imgVovo"
+        android:layout_width="90dp"
+        android:layout_height="90dp"
+        android:src="@drawable/vovo"
+        android:scaleType="fitCenter"
+        app:layout_constraintStart_toStartOf="@id/imgSuco"
+        app:layout_constraintTop_toBottomOf="@id/imgSuco"
+        android:layout_marginTop="24dp"/>
+
+    <Button
+        android:id="@+id/btnVovo"
+        android:layout_width="90dp"
+        android:layout_height="65dp"
+        android:backgroundTint="#A8E6A3"
+        app:icon="@drawable/play"
+        app:iconGravity="textStart"
+        app:iconSize="36dp"
+        app:iconTint="#1A1818"
+        app:layout_constraintStart_toEndOf="@id/imgVovo"
+        app:layout_constraintTop_toTopOf="@id/imgVovo"
+        android:layout_marginStart="12dp"/>
+
+    <EditText
+        android:id="@+id/edtVovo"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:hint="Digite a palavra"
+        android:textSize="18sp"
+        app:layout_constraintStart_toEndOf="@id/btnVovo"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="@id/btnVovo"
+        android:layout_marginStart="12dp"
+        android:layout_marginEnd="16dp"/>
+
+    <!-- CAFÉ -->
+    <ImageView
+        android:id="@+id/imgCafe"
+        android:layout_width="90dp"
+        android:layout_height="90dp"
+        android:src="@drawable/cafe"
+        android:scaleType="fitCenter"
+        app:layout_constraintStart_toStartOf="@id/imgSuco"
+        app:layout_constraintTop_toBottomOf="@id/imgVovo"
+        android:layout_marginTop="24dp"/>
+
+    <Button
+        android:id="@+id/btnCafe"
+        android:layout_width="90dp"
+        android:layout_height="65dp"
+        android:backgroundTint="#A8E6A3"
+        app:icon="@drawable/play"
+        app:iconGravity="textStart"
+        app:iconSize="36dp"
+        app:iconTint="#1A1818"
+        app:layout_constraintStart_toEndOf="@id/imgCafe"
+        app:layout_constraintTop_toTopOf="@id/imgCafe"
+        android:layout_marginStart="12dp"/>
+
+    <EditText
+        android:id="@+id/edtCafe"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:hint="Digite a palavra"
+        android:textSize="18sp"
+        app:layout_constraintStart_toEndOf="@id/btnCafe"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="@id/btnCafe"
+        android:layout_marginStart="12dp"
+        android:layout_marginEnd="16dp"/>
+
+    <!-- GATO -->
+    <ImageView
+        android:id="@+id/imgGato"
+        android:layout_width="90dp"
+        android:layout_height="90dp"
+        android:src="@drawable/gato"
+        android:scaleType="fitCenter"
+        app:layout_constraintStart_toStartOf="@id/imgSuco"
+        app:layout_constraintTop_toBottomOf="@id/imgCafe"
+        android:layout_marginTop="24dp"/>
+
+    <Button
+        android:id="@+id/btnGato"
+        android:layout_width="90dp"
+        android:layout_height="65dp"
+        android:backgroundTint="#A8E6A3"
+        app:icon="@drawable/play"
+        app:iconGravity="textStart"
+        app:iconSize="36dp"
+        app:iconTint="#1A1818"
+        app:layout_constraintStart_toEndOf="@id/imgGato"
+        app:layout_constraintTop_toTopOf="@id/imgGato"
+        android:layout_marginStart="12dp"/>
+
+    <EditText
+        android:id="@+id/edtGato"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:hint="Digite a palavra"
+        android:textSize="18sp"
+        app:layout_constraintStart_toEndOf="@id/btnGato"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="@id/btnGato"
+        android:layout_marginStart="12dp"
+        android:layout_marginEnd="16dp"/>
+
+    <!-- BOTÃO FINAL (CORRIGIDO) -->
+    <Button
+        android:id="@+id/btnVerificar2"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:backgroundTint="#A8E6A3"
+        android:text="Próxima etapa do Exercício"
+        android:textColor="#0B0B0B"
+        app:layout_constraintTop_toBottomOf="@id/imgGato"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="24dp"
+        android:layout_marginBottom="24dp"
+        app:layout_constraintBottom_toBottomOf="parent"/>
+</androidx.constraintlayout.widget.ConstraintLayout>

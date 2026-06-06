@@ -1,0 +1,282 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <TextView
+        android:id="@+id/txtExplicacao33"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_margin="16dp"
+        android:gravity="center"
+        android:text="Escute os áudios e, em seguida, digite o que ouviu."
+        android:textColor="#4A90E2"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+    <!-- CARRO -->
+    <ImageView
+        android:id="@+id/imgCarro"
+        android:layout_width="70dp"
+        android:layout_height="70dp"
+        android:layout_marginStart="16dp"
+        android:layout_marginTop="16dp"
+        android:src="@drawable/carro"
+        app:layout_constraintTop_toBottomOf="@id/txtExplicacao33"
+        app:layout_constraintStart_toStartOf="parent"/>
+
+    <Button
+        android:id="@+id/btnCarro"
+        android:layout_width="72dp"
+        android:layout_height="55dp"
+        android:layout_marginStart="10dp"
+        android:backgroundTint="#A8E6A3"
+        app:icon="@drawable/play"
+        app:iconGravity="textStart"
+        app:iconSize="30dp"
+        app:iconTint="#1A1818"
+        app:layout_constraintStart_toEndOf="@id/imgCarro"
+        app:layout_constraintTop_toTopOf="@id/imgCarro"/>
+
+    <EditText
+        android:id="@+id/edtCarro"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="10dp"
+        android:layout_marginEnd="16dp"
+        android:hint="Digite a palavra"
+        android:textSize="16sp"
+        app:layout_constraintStart_toEndOf="@id/btnCarro"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="@id/btnCarro"/>
+
+    <!-- NOITE -->
+    <ImageView
+        android:id="@+id/imgNoite"
+        android:layout_width="70dp"
+        android:layout_height="70dp"
+        android:layout_marginTop="16dp"
+        android:src="@drawable/noite"
+        app:layout_constraintStart_toStartOf="@id/imgCarro"
+        app:layout_constraintTop_toBottomOf="@id/imgCarro"/>
+
+    <Button
+        android:id="@+id/btnNoite"
+        android:layout_width="72dp"
+        android:layout_height="55dp"
+        android:layout_marginStart="10dp"
+        android:backgroundTint="#A8E6A3"
+        app:icon="@drawable/play"
+        app:iconGravity="textStart"
+        app:iconSize="30dp"
+        app:iconTint="#1A1818"
+        app:layout_constraintStart_toEndOf="@id/imgNoite"
+        app:layout_constraintTop_toTopOf="@id/imgNoite"/>
+
+    <EditText
+        android:id="@+id/edtNoite"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="10dp"
+        android:layout_marginEnd="16dp"
+        android:hint="Digite a palavra"
+        android:textSize="16sp"
+        app:layout_constraintStart_toEndOf="@id/btnNoite"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="@id/btnNoite"/>
+
+    <!-- CHAVE -->
+    <ImageView
+        android:id="@+id/imgChave"
+        android:layout_width="70dp"
+        android:layout_height="70dp"
+        android:layout_marginTop="16dp"
+        android:src="@drawable/chave"
+        app:layout_constraintStart_toStartOf="@id/imgNoite"
+        app:layout_constraintTop_toBottomOf="@id/imgNoite"/>
+
+    <Button
+        android:id="@+id/btnChave"
+        android:layout_width="72dp"
+        android:layout_height="55dp"
+        android:layout_marginStart="10dp"
+        android:backgroundTint="#A8E6A3"
+        app:icon="@drawable/play"
+        app:iconGravity="textStart"
+        app:iconSize="30dp"
+        app:iconTint="#1A1818"
+        app:layout_constraintStart_toEndOf="@id/imgChave"
+        app:layout_constraintTop_toTopOf="@id/imgChave"/>
+
+    <EditText
+        android:id="@+id/edtChave"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="10dp"
+        android:layout_marginEnd="16dp"
+        android:hint="Digite a palavra"
+        android:textSize="16sp"
+        app:layout_constraintStart_toEndOf="@id/btnChave"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="@id/btnChave"/>
+
+    <!-- ROUPA -->
+    <ImageView
+        android:id="@+id/imgRoupa"
+        android:layout_width="70dp"
+        android:layout_height="70dp"
+        android:layout_marginTop="16dp"
+        android:src="@drawable/roupa"
+        app:layout_constraintStart_toStartOf="@id/imgChave"
+        app:layout_constraintTop_toBottomOf="@id/imgChave"/>
+
+    <Button
+        android:id="@+id/btnRoupa"
+        android:layout_width="72dp"
+        android:layout_height="55dp"
+        android:layout_marginStart="10dp"
+        android:backgroundTint="#A8E6A3"
+        app:icon="@drawable/play"
+        app:iconGravity="textStart"
+        app:iconSize="30dp"
+        app:iconTint="#1A1818"
+        app:layout_constraintStart_toEndOf="@id/imgRoupa"
+        app:layout_constraintTop_toTopOf="@id/imgRoupa"/>
+
+    <EditText
+        android:id="@+id/edtRoupa"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="10dp"
+        android:layout_marginEnd="16dp"
+        android:hint="Digite a palavra"
+        android:textSize="16sp"
+        app:layout_constraintStart_toEndOf="@id/btnRoupa"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="@id/btnRoupa"/>
+
+    <!-- ARROZ -->
+    <ImageView
+        android:id="@+id/imgArroz"
+        android:layout_width="70dp"
+        android:layout_height="70dp"
+        android:layout_marginTop="16dp"
+        android:src="@drawable/arroz"
+        app:layout_constraintStart_toStartOf="@id/imgRoupa"
+        app:layout_constraintTop_toBottomOf="@id/imgRoupa"/>
+
+    <Button
+        android:id="@+id/btnArroz"
+        android:layout_width="72dp"
+        android:layout_height="55dp"
+        android:layout_marginStart="10dp"
+        android:backgroundTint="#A8E6A3"
+        app:icon="@drawable/play"
+        app:iconGravity="textStart"
+        app:iconSize="30dp"
+        app:iconTint="#1A1818"
+        app:layout_constraintStart_toEndOf="@id/imgArroz"
+        app:layout_constraintTop_toTopOf="@id/imgArroz"/>
+
+    <EditText
+        android:id="@+id/edtArroz"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="10dp"
+        android:layout_marginEnd="16dp"
+        android:hint="Digite a palavra"
+        android:textSize="16sp"
+        app:layout_constraintStart_toEndOf="@id/btnArroz"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="@id/btnArroz"/>
+
+    <!-- ÔNIBUS -->
+    <ImageView
+        android:id="@+id/imgOnibus"
+        android:layout_width="70dp"
+        android:layout_height="70dp"
+        android:layout_marginTop="16dp"
+        android:src="@drawable/onibus"
+        app:layout_constraintStart_toStartOf="@id/imgArroz"
+        app:layout_constraintTop_toBottomOf="@id/imgArroz"/>
+
+    <Button
+        android:id="@+id/btnOnibus"
+        android:layout_width="72dp"
+        android:layout_height="55dp"
+        android:layout_marginStart="10dp"
+        android:backgroundTint="#A8E6A3"
+        app:icon="@drawable/play"
+        app:iconGravity="textStart"
+        app:iconSize="30dp"
+        app:iconTint="#1A1818"
+        app:layout_constraintStart_toEndOf="@id/imgOnibus"
+        app:layout_constraintTop_toTopOf="@id/imgOnibus"/>
+
+    <EditText
+        android:id="@+id/edtOnibus"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="10dp"
+        android:layout_marginEnd="16dp"
+        android:hint="Digite a palavra"
+        android:textSize="16sp"
+        app:layout_constraintStart_toEndOf="@id/btnOnibus"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="@id/btnOnibus"/>
+
+    <!-- TRABALHO -->
+    <ImageView
+        android:id="@+id/imgTrabalho"
+        android:layout_width="70dp"
+        android:layout_height="70dp"
+        android:layout_marginTop="16dp"
+        android:src="@drawable/trabalho"
+        app:layout_constraintStart_toStartOf="@id/imgOnibus"
+        app:layout_constraintTop_toBottomOf="@id/imgOnibus"/>
+
+    <Button
+        android:id="@+id/btnTrabalho"
+        android:layout_width="72dp"
+        android:layout_height="55dp"
+        android:layout_marginStart="10dp"
+        android:backgroundTint="#A8E6A3"
+        app:icon="@drawable/play"
+        app:iconGravity="textStart"
+        app:iconSize="30dp"
+        app:iconTint="#1A1818"
+        app:layout_constraintStart_toEndOf="@id/imgTrabalho"
+        app:layout_constraintTop_toTopOf="@id/imgTrabalho"/>
+
+    <EditText
+        android:id="@+id/edtTrabalho"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="10dp"
+        android:layout_marginEnd="16dp"
+        android:hint="Digite a palavra"
+        android:textSize="16sp"
+        app:layout_constraintStart_toEndOf="@id/btnTrabalho"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="@id/btnTrabalho"/>
+
+    <!-- BOTÃO FINAL -->
+    <Button
+        android:id="@+id/btnVerificar333"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:backgroundTint="#A8E6A3"
+        android:text="Próxima etapa"
+        android:textColor="#0B0B0B"
+        app:layout_constraintTop_toBottomOf="@id/imgTrabalho"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"/>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

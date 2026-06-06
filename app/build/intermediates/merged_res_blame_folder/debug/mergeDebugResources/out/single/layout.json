@@ -1,0 +1,106 @@
+[
+    {
+        "merged": "com.univap.lume.app-mergeDebugResources-47:/layout/activity_unidade3licao3ex4_2.xml",
+        "source": "com.univap.lume.app-main-50:/layout/activity_unidade3licao3ex4_2.xml"
+    },
+    {
+        "merged": "com.univap.lume.app-mergeDebugResources-47:/layout/activity_mapeartea.xml",
+        "source": "com.univap.lume.app-main-50:/layout/activity_mapeartea.xml"
+    },
+    {
+        "merged": "com.univap.lume.app-mergeDebugResources-47:/layout/activity_unidade3licao3ex2_2.xml",
+        "source": "com.univap.lume.app-main-50:/layout/activity_unidade3licao3ex2_2.xml"
+    },
+    {
+        "merged": "com.univap.lume.app-mergeDebugResources-47:/layout/activity_unidade3licao3ex1_2.xml",
+        "source": "com.univap.lume.app-main-50:/layout/activity_unidade3licao3ex1_2.xml"
+    },
+    {
+        "merged": "com.univap.lume.app-mergeDebugResources-47:/layout/activity_licoes3.xml",
+        "source": "com.univap.lume.app-main-50:/layout/activity_licoes3.xml"
+    },
+    {
+        "merged": "com.univap.lume.app-mergeDebugResources-47:/layout/activity_avatar.xml",
+        "source": "com.univap.lume.app-main-50:/layout/activity_avatar.xml"
+    },
+    {
+        "merged": "com.univap.lume.app-mergeDebugResources-47:/layout/activity_unidade3licao3.xml",
+        "source": "com.univap.lume.app-main-50:/layout/activity_unidade3licao3.xml"
+    },
+    {
+        "merged": "com.univap.lume.app-mergeDebugResources-47:/layout/activity_stoplicoesabout.xml",
+        "source": "com.univap.lume.app-main-50:/layout/activity_stoplicoesabout.xml"
+    },
+    {
+        "merged": "com.univap.lume.app-mergeDebugResources-47:/layout/activity_licoes.xml",
+        "source": "com.univap.lume.app-main-50:/layout/activity_licoes.xml"
+    },
+    {
+        "merged": "com.univap.lume.app-mergeDebugResources-47:/layout/activity_unidade3licao3ex3.xml",
+        "source": "com.univap.lume.app-main-50:/layout/activity_unidade3licao3ex3.xml"
+    },
+    {
+        "merged": "com.univap.lume.app-mergeDebugResources-47:/layout/activity_aboutlicoes.xml",
+        "source": "com.univap.lume.app-main-50:/layout/activity_aboutlicoes.xml"
+    },
+    {
+        "merged": "com.univap.lume.app-mergeDebugResources-47:/layout/activity_unidade1_licao1_ex4_3.xml",
+        "source": "com.univap.lume.app-main-50:/layout/activity_unidade1_licao1_ex4_3.xml"
+    },
+    {
+        "merged": "com.univap.lume.app-mergeDebugResources-47:/layout/activity_unidade1licao1ex1.xml",
+        "source": "com.univap.lume.app-main-50:/layout/activity_unidade1licao1ex1.xml"
+    },
+    {
+        "merged": "com.univap.lume.app-mergeDebugResources-47:/layout/activity_testesensorial.xml",
+        "source": "com.univap.lume.app-main-50:/layout/activity_testesensorial.xml"
+    },
+    {
+        "merged": "com.univap.lume.app-mergeDebugResources-47:/layout/activity_register.xml",
+        "source": "com.univap.lume.app-main-50:/layout/activity_register.xml"
+    },
+    {
+        "merged": "com.univap.lume.app-mergeDebugResources-47:/layout/activity_unidade3licao3ex4.xml",
+        "source": "com.univap.lume.app-main-50:/layout/activity_unidade3licao3ex4.xml"
+    },
+    {
+        "merged": "com.univap.lume.app-mergeDebugResources-47:/layout/activity_unidade1licao1ex4_2.xml",
+        "source": "com.univap.lume.app-main-50:/layout/activity_unidade1licao1ex4_2.xml"
+    },
+    {
+        "merged": "com.univap.lume.app-mergeDebugResources-47:/layout/activity_unidade2_1.xml",
+        "source": "com.univap.lume.app-main-50:/layout/activity_unidade2_1.xml"
+    },
+    {
+        "merged": "com.univap.lume.app-mergeDebugResources-47:/layout/activity_unidade3licao3ex2.xml",
+        "source": "com.univap.lume.app-main-50:/layout/activity_unidade3licao3ex2.xml"
+    },
+    {
+        "merged": "com.univap.lume.app-mergeDebugResources-47:/layout/activity_unidade1licao1ex4.xml",
+        "source": "com.univap.lume.app-main-50:/layout/activity_unidade1licao1ex4.xml"
+    },
+    {
+        "merged": "com.univap.lume.app-mergeDebugResources-47:/layout/activity_login.xml",
+        "source": "com.univap.lume.app-main-50:/layout/activity_login.xml"
+    },
+    {
+        "merged": "com.univap.lume.app-mergeDebugResources-47:/layout/activity_main.xml",
+        "source": "com.univap.lume.app-main-50:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.univap.lume.app-mergeDebugResources-47:/layout/activity_unidade1licao1ex2.xml",
+        "source": "com.univap.lume.app-main-50:/layout/activity_unidade1licao1ex2.xml"
+    },
+    {
+        "merged": "com.univap.lume.app-mergeDebugResources-47:/layout/activity_unidade2.xml",
+        "source": "com.univap.lume.app-main-50:/layout/activity_unidade2.xml"
+    },
+    {
+        "merged": "com.univap.lume.app-mergeDebugResources-47:/layout/activity_unidade1licao1ex4_4.xml",
+        "source": "com.univap.lume.app-main-50:/layout/activity_unidade1licao1ex4_4.xml"
+    },
+    {
+        "merged": "com.univap.lume.app-mergeDebugResources-47:/layout/activity_unidade3licao3ex5.xml",
+        "source": "com.univap.lume.app-main-50:/layout/activity_unidade3licao3ex5.xml"
+    }
+]

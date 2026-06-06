@@ -1,0 +1,245 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <TextView
+        android:id="@+id/txtExplicacao51"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_margin="20dp"
+        android:gravity="center"
+        android:text="Escute os áudios e, em seguida, digite o que ouviu."
+        android:textColor="#4A90E2"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+    <!-- REMÉDIO -->
+
+    <ImageView
+        android:id="@+id/imgRemedio"
+        android:layout_width="80dp"
+        android:layout_height="80dp"
+        android:src="@drawable/remedio"
+        android:layout_marginTop="20dp"
+        android:layout_marginStart="16dp"
+        app:layout_constraintTop_toBottomOf="@id/txtExplicacao51"
+        app:layout_constraintStart_toStartOf="parent"/>
+
+    <Button
+        android:id="@+id/btnRemedio"
+        android:layout_width="80dp"
+        android:layout_height="55dp"
+        android:backgroundTint="#A8E6A3"
+        app:icon="@drawable/play"
+        app:iconSize="30dp"
+        app:iconTint="#1A1818"
+        app:layout_constraintStart_toEndOf="@id/imgRemedio"
+        app:layout_constraintTop_toTopOf="@id/imgRemedio"
+        android:layout_marginStart="10dp"/>
+
+    <EditText
+        android:id="@+id/edtRemedio"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:hint="Digite a palavra"
+        android:textSize="16sp"
+        app:layout_constraintStart_toEndOf="@id/btnRemedio"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="@id/btnRemedio"
+        android:layout_marginStart="10dp"
+        android:layout_marginEnd="16dp"/>
+
+    <!-- COMIDA -->
+
+    <ImageView
+        android:id="@+id/imgComida"
+        android:layout_width="80dp"
+        android:layout_height="80dp"
+        android:src="@drawable/comida"
+        android:layout_marginTop="18dp"
+        app:layout_constraintTop_toBottomOf="@id/imgRemedio"
+        app:layout_constraintStart_toStartOf="@id/imgRemedio"/>
+
+    <Button
+        android:id="@+id/btnComida"
+        android:layout_width="80dp"
+        android:layout_height="55dp"
+        android:backgroundTint="#A8E6A3"
+        app:icon="@drawable/play"
+        app:iconSize="30dp"
+        app:iconTint="#1A1818"
+        app:layout_constraintStart_toEndOf="@id/imgComida"
+        app:layout_constraintTop_toTopOf="@id/imgComida"
+        android:layout_marginStart="10dp"/>
+
+    <EditText
+        android:id="@+id/edtComida"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:hint="Digite a palavra"
+        android:textSize="16sp"
+        app:layout_constraintStart_toEndOf="@id/btnComida"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="@id/btnComida"
+        android:layout_marginStart="10dp"
+        android:layout_marginEnd="16dp"/>
+
+    <!-- ÁGUA -->
+
+    <ImageView
+        android:id="@+id/imgAgua"
+        android:layout_width="80dp"
+        android:layout_height="80dp"
+        android:src="@drawable/agua"
+        android:layout_marginTop="18dp"
+        app:layout_constraintTop_toBottomOf="@id/imgComida"
+        app:layout_constraintStart_toStartOf="@id/imgRemedio"/>
+
+    <Button
+        android:id="@+id/btnAgua"
+        android:layout_width="80dp"
+        android:layout_height="55dp"
+        android:backgroundTint="#A8E6A3"
+        app:icon="@drawable/play"
+        app:iconSize="30dp"
+        app:iconTint="#1A1818"
+        app:layout_constraintStart_toEndOf="@id/imgAgua"
+        app:layout_constraintTop_toTopOf="@id/imgAgua"
+        android:layout_marginStart="10dp"/>
+
+    <EditText
+        android:id="@+id/edtAgua"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:hint="Digite a palavra"
+        android:textSize="16sp"
+        app:layout_constraintStart_toEndOf="@id/btnAgua"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="@id/btnAgua"
+        android:layout_marginStart="10dp"
+        android:layout_marginEnd="16dp"/>
+
+    <!-- MERCADO -->
+
+    <ImageView
+        android:id="@+id/imgMercado"
+        android:layout_width="80dp"
+        android:layout_height="80dp"
+        android:src="@drawable/mercado"
+        android:layout_marginTop="18dp"
+        app:layout_constraintTop_toBottomOf="@id/imgAgua"
+        app:layout_constraintStart_toStartOf="@id/imgRemedio"/>
+
+    <Button
+        android:id="@+id/btnMercado"
+        android:layout_width="80dp"
+        android:layout_height="55dp"
+        android:backgroundTint="#A8E6A3"
+        app:icon="@drawable/play"
+        app:iconSize="30dp"
+        app:iconTint="#1A1818"
+        app:layout_constraintStart_toEndOf="@id/imgMercado"
+        app:layout_constraintTop_toTopOf="@id/imgMercado"
+        android:layout_marginStart="10dp"/>
+
+    <EditText
+        android:id="@+id/edtMercado"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:hint="Digite a palavra"
+        android:textSize="16sp"
+        app:layout_constraintStart_toEndOf="@id/btnMercado"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="@id/btnMercado"
+        android:layout_marginStart="10dp"
+        android:layout_marginEnd="16dp"/>
+
+    <!-- PREÇO -->
+
+    <ImageView
+        android:id="@+id/imgPreco"
+        android:layout_width="80dp"
+        android:layout_height="80dp"
+        android:src="@drawable/preco"
+        android:layout_marginTop="18dp"
+        app:layout_constraintTop_toBottomOf="@id/imgMercado"
+        app:layout_constraintStart_toStartOf="@id/imgRemedio"/>
+
+    <Button
+        android:id="@+id/btnPreco"
+        android:layout_width="80dp"
+        android:layout_height="55dp"
+        android:backgroundTint="#A8E6A3"
+        app:icon="@drawable/play"
+        app:iconSize="30dp"
+        app:iconTint="#1A1818"
+        app:layout_constraintStart_toEndOf="@id/imgPreco"
+        app:layout_constraintTop_toTopOf="@id/imgPreco"
+        android:layout_marginStart="10dp"/>
+
+    <EditText
+        android:id="@+id/edtPreco"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:hint="Digite a palavra"
+        android:textSize="16sp"
+        app:layout_constraintStart_toEndOf="@id/btnPreco"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="@id/btnPreco"
+        android:layout_marginStart="10dp"
+        android:layout_marginEnd="16dp"/>
+
+    <!-- BANCO -->
+
+    <ImageView
+        android:id="@+id/imgBanco"
+        android:layout_width="80dp"
+        android:layout_height="80dp"
+        android:src="@drawable/banco"
+        android:layout_marginTop="18dp"
+        app:layout_constraintTop_toBottomOf="@id/imgPreco"
+        app:layout_constraintStart_toStartOf="@id/imgRemedio"/>
+
+    <Button
+        android:id="@+id/btnBanco"
+        android:layout_width="80dp"
+        android:layout_height="55dp"
+        android:backgroundTint="#A8E6A3"
+        app:icon="@drawable/play"
+        app:iconSize="30dp"
+        app:iconTint="#1A1818"
+        app:layout_constraintStart_toEndOf="@id/imgBanco"
+        app:layout_constraintTop_toTopOf="@id/imgBanco"
+        android:layout_marginStart="10dp"/>
+
+    <EditText
+        android:id="@+id/edtBanco"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:hint="Digite a palavra"
+        android:textSize="16sp"
+        app:layout_constraintStart_toEndOf="@id/btnBanco"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="@id/btnBanco"
+        android:layout_marginStart="10dp"
+        android:layout_marginEnd="16dp"/>
+
+    <Button
+        android:id="@+id/btnVerificar555"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="30dp"
+        android:backgroundTint="#A8E6A3"
+        android:text="Próxima etapa do Exercício"
+        android:textColor="#0B0B0B"
+        app:layout_constraintTop_toBottomOf="@id/imgBanco"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

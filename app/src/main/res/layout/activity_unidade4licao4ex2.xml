@@ -1,0 +1,275 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <TextView
+            android:id="@+id/txtExplicacao42"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:text="Escute os áudios e, em seguida, digite o que ouviu."
+            android:textColor="#4A90E2"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="16dp"/>
+
+        <!-- TELEFONE -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:layout_marginBottom="12dp">
+
+            <ImageView
+                android:id="@+id/imgTelefone"
+                android:layout_width="70dp"
+                android:layout_height="70dp"
+                android:src="@drawable/telefone"/>
+
+            <Button
+                android:id="@+id/btnTelefone"
+                android:layout_width="72dp"
+                android:layout_height="55dp"
+                android:backgroundTint="#A8E6A3"
+                android:layout_marginStart="10dp"
+                app:icon="@drawable/play"
+                app:iconGravity="textStart"
+                app:iconSize="30dp"
+                app:iconTint="#1A1818"/>
+
+            <EditText
+                android:id="@+id/edtTelefone"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:hint="Digite a palavra"
+                android:textSize="16sp"
+                android:layout_marginStart="10dp"/>
+        </LinearLayout>
+
+        <!-- EDUCAÇÃO -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:layout_marginBottom="12dp">
+
+            <ImageView
+                android:id="@+id/imgEducacao"
+                android:layout_width="70dp"
+                android:layout_height="70dp"
+                android:src="@drawable/educacao"/>
+
+            <Button
+                android:id="@+id/btnEducacao"
+                android:layout_width="72dp"
+                android:layout_height="55dp"
+                android:backgroundTint="#A8E6A3"
+                android:layout_marginStart="10dp"
+                app:icon="@drawable/play"
+                app:iconSize="30dp"
+                app:iconTint="#1A1818"/>
+
+            <EditText
+                android:id="@+id/edtEducacao"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:hint="Digite a palavra"
+                android:textSize="16sp"
+                android:layout_marginStart="10dp"/>
+        </LinearLayout>
+
+        <!-- NATUREZA -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:layout_marginBottom="12dp">
+
+            <ImageView
+                android:id="@+id/imgNatureza"
+                android:layout_width="70dp"
+                android:layout_height="70dp"
+                android:src="@drawable/natureza"/>
+
+            <Button
+                android:id="@+id/btnNatureza"
+                android:layout_width="72dp"
+                android:layout_height="55dp"
+                android:backgroundTint="#A8E6A3"
+                android:layout_marginStart="10dp"
+                app:icon="@drawable/play"
+                app:iconSize="30dp"
+                app:iconTint="#1A1818"/>
+
+            <EditText
+                android:id="@+id/edtNatureza"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:hint="Digite a palavra"
+                android:textSize="16sp"
+                android:layout_marginStart="10dp"/>
+        </LinearLayout>
+
+        <!-- HEROÍSMO -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:layout_marginBottom="12dp">
+
+            <ImageView
+                android:id="@+id/imgHeroismo"
+                android:layout_width="70dp"
+                android:layout_height="70dp"
+                android:src="@drawable/heroismo"/>
+
+            <Button
+                android:id="@+id/btnHeroismo"
+                android:layout_width="72dp"
+                android:layout_height="55dp"
+                android:backgroundTint="#A8E6A3"
+                android:layout_marginStart="10dp"
+                app:icon="@drawable/play"
+                app:iconSize="30dp"
+                app:iconTint="#1A1818"/>
+
+            <EditText
+                android:id="@+id/edtHeroismo"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:hint="Digite a palavra"
+                android:textSize="16sp"
+                android:layout_marginStart="10dp"/>
+        </LinearLayout>
+
+        <!-- FELICIDADE -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:layout_marginBottom="12dp">
+
+            <ImageView
+                android:id="@+id/imgFelicidade"
+                android:layout_width="70dp"
+                android:layout_height="70dp"
+                android:src="@drawable/felicidade"/>
+
+            <Button
+                android:id="@+id/btnFelicidade"
+                android:layout_width="72dp"
+                android:layout_height="55dp"
+                android:backgroundTint="#A8E6A3"
+                android:layout_marginStart="10dp"
+                app:icon="@drawable/play"
+                app:iconSize="30dp"
+                app:iconTint="#1A1818"/>
+
+            <EditText
+                android:id="@+id/edtFelicidade"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:hint="Digite a palavra"
+                android:textSize="16sp"
+                android:layout_marginStart="10dp"/>
+        </LinearLayout>
+
+        <!-- TECNOLOGIA -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:layout_marginBottom="12dp">
+
+            <ImageView
+                android:id="@+id/imgTecnologia"
+                android:layout_width="70dp"
+                android:layout_height="70dp"
+                android:src="@drawable/tecnologia"/>
+
+            <Button
+                android:id="@+id/btnTecnologia"
+                android:layout_width="72dp"
+                android:layout_height="55dp"
+                android:backgroundTint="#A8E6A3"
+                android:layout_marginStart="10dp"
+                app:icon="@drawable/play"
+                app:iconSize="30dp"
+                app:iconTint="#1A1818"/>
+
+            <EditText
+                android:id="@+id/edtTecnologia"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:hint="Digite a palavra"
+                android:textSize="16sp"
+                android:layout_marginStart="10dp"/>
+        </LinearLayout>
+
+        <!-- UTILIDADE -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:layout_marginBottom="24dp">
+
+            <ImageView
+                android:id="@+id/imgUtilidade"
+                android:layout_width="70dp"
+                android:layout_height="70dp"
+                android:src="@drawable/utilidade"/>
+
+            <Button
+                android:id="@+id/btnUtilidade"
+                android:layout_width="72dp"
+                android:layout_height="55dp"
+                android:backgroundTint="#A8E6A3"
+                android:layout_marginStart="10dp"
+                app:icon="@drawable/play"
+                app:iconSize="30dp"
+                app:iconTint="#1A1818"/>
+
+            <EditText
+                android:id="@+id/edtUtilidade"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:hint="Digite a palavra"
+                android:textSize="16sp"
+                android:layout_marginStart="10dp"/>
+        </LinearLayout>
+
+        <!-- BOTÃO FINAL -->
+        <Button
+            android:id="@+id/btnVerificar4"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:backgroundTint="#A8E6A3"
+            android:text="Próxima etapa"
+            android:textColor="#0B0B0B"/>
+
+    </LinearLayout>
+</ScrollView>

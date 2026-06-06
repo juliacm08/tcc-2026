@@ -1,0 +1,238 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/linearLayout9"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <TextView
+        android:id="@+id/txt_explicacao7"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Etapa 2 do exercício 4:"
+        android:textColor="#4A90E2"
+        android:textColorLink="#4A90E2"
+        android:textSize="20sp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.497"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.044" />
+
+    <TextView
+        android:id="@+id/txt_explicacao8"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Escute os áudios e escreva as sílabas:"
+        android:textColor="#4A90E2"
+        android:textColorLink="#4A90E2"
+        android:textSize="20sp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.109" />
+
+    <Button
+        android:id="@+id/btn_proxlicao4_2"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:backgroundTint="#A8E6A3"
+        android:text="Próxima etapa do execício"
+        android:textColor="#1A1818"
+        android:textSize="20sp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.498"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.942" />
+
+    <Button
+        android:id="@+id/btn_silabaAI"
+        android:layout_width="76dp"
+        android:layout_height="55dp"
+        android:backgroundTint="#A8E6A3"
+        app:icon="@drawable/play"
+        app:iconGravity="start"
+        app:iconSize="30dp"
+        app:iconTint="#1A1818"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/txt_explicacao8"
+        android:layout_marginStart="20dp"
+        android:layout_marginTop="24dp"/>
+
+    <!-- BOTÃO EI -->
+    <Button
+        android:id="@+id/btn_silabaEI"
+        android:layout_width="76dp"
+        android:layout_height="55dp"
+        android:backgroundTint="#A8E6A3"
+        app:icon="@drawable/play"
+        app:iconGravity="start"
+        app:iconSize="30dp"
+        app:iconTint="#1A1818"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/btn_silabaAI"
+        android:layout_marginStart="20dp"
+        android:layout_marginTop="16dp"/>
+
+    <!-- BOTÃO OI -->
+    <Button
+        android:id="@+id/btn_silabaOI"
+        android:layout_width="76dp"
+        android:layout_height="55dp"
+        android:backgroundTint="#A8E6A3"
+        app:icon="@drawable/play"
+        app:iconGravity="start"
+        app:iconSize="30dp"
+        app:iconTint="#1A1818"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/btn_silabaEI"
+        android:layout_marginStart="20dp"
+        android:layout_marginTop="16dp"/>
+
+    <!-- BOTÃO AU -->
+    <Button
+        android:id="@+id/btn_silabaAU"
+        android:layout_width="76dp"
+        android:layout_height="55dp"
+        android:backgroundTint="#A8E6A3"
+        app:icon="@drawable/play"
+        app:iconGravity="start"
+        app:iconSize="30dp"
+        app:iconTint="#1A1818"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/btn_silabaOI"
+        android:layout_marginStart="20dp"
+        android:layout_marginTop="16dp"/>
+
+    <!-- BOTÃO EU -->
+    <Button
+        android:id="@+id/btn_silabaEU"
+        android:layout_width="76dp"
+        android:layout_height="55dp"
+        android:backgroundTint="#A8E6A3"
+        app:icon="@drawable/play"
+        app:iconGravity="start"
+        app:iconSize="30dp"
+        app:iconTint="#1A1818"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/btn_silabaAU"
+        android:layout_marginStart="20dp"
+        android:layout_marginTop="16dp"/>
+
+    <!-- BOTÃO OU -->
+    <Button
+        android:id="@+id/btn_silabaOU"
+        android:layout_width="76dp"
+        android:layout_height="55dp"
+        android:backgroundTint="#A8E6A3"
+        app:icon="@drawable/play"
+        app:iconGravity="start"
+        app:iconSize="30dp"
+        app:iconTint="#1A1818"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/btn_silabaEU"
+        android:layout_marginStart="20dp"
+        android:layout_marginTop="16dp"/>
+
+    <EditText
+        android:id="@+id/edt_silabaAI"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:ems="10"
+        android:hint="Insira a Silaba:"
+        android:inputType="text"
+        android:text=""
+        android:textColorHint="#1A1818"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.83"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.205" />
+
+    <EditText
+        android:id="@+id/edt_silabaEI"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:ems="10"
+        android:hint="Insira a Silaba:"
+        android:inputType="text"
+        android:text=""
+        android:textColorHint="#1A1818"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.85"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.303" />
+
+    <EditText
+        android:id="@+id/edt_silabaOI"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:ems="10"
+        android:hint="Insira a Silaba:"
+        android:inputType="text"
+        android:text=""
+        android:textColorHint="#1A1818"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.845"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.424" />
+
+    <EditText
+        android:id="@+id/edt_silabaAU"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:ems="10"
+        android:hint="Insira a Silaba:"
+        android:inputType="text"
+        android:text=""
+        android:textColorHint="#1A1818"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.84"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.53" />
+
+    <EditText
+        android:id="@+id/edt_silabaEU"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:ems="10"
+        android:hint="Insira a Silaba:"
+        android:inputType="text"
+        android:text=""
+        android:textColorHint="#1A1818"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.835"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.657" />
+
+    <EditText
+        android:id="@+id/edt_silabaOU"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:ems="10"
+        android:hint="Insira a Silaba:"
+        android:inputType="text"
+        android:text=""
+        android:textColorHint="#1A1818"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.83"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.775" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

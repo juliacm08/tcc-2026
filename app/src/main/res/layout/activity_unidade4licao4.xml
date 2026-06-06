@@ -1,0 +1,275 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <TextView
+            android:id="@+id/txtExplicacao44"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:text="Escute os áudios e, em seguida, digite o que ouviu."
+            android:textColor="#4A90E2"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="16dp"/>
+
+
+        <!-- GELADEIRA -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:layout_marginBottom="12dp">
+
+            <ImageView
+                android:id="@+id/imgGeladeira"
+                android:layout_width="70dp"
+                android:layout_height="70dp"
+                android:src="@drawable/geladeira"/>
+
+            <Button
+                android:id="@+id/btnGeladeira"
+                android:layout_width="72dp"
+                android:layout_height="55dp"
+                android:backgroundTint="#A8E6A3"
+                android:layout_marginStart="10dp"
+                app:icon="@drawable/play"
+                app:iconSize="30dp"
+                app:iconTint="#1A1818"/>
+
+            <EditText
+                android:id="@+id/edtGeladeira"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:hint="Digite a palavra"
+                android:textSize="16sp"
+                android:layout_marginStart="10dp"/>
+        </LinearLayout>
+
+        <!-- PASSARINHO -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:layout_marginBottom="12dp">
+
+            <ImageView
+                android:id="@+id/imgPassarinho"
+                android:layout_width="70dp"
+                android:layout_height="70dp"
+                android:src="@drawable/passarinho"/>
+
+            <Button
+                android:id="@+id/btnPassarinho"
+                android:layout_width="72dp"
+                android:layout_height="55dp"
+                android:backgroundTint="#A8E6A3"
+                android:layout_marginStart="10dp"
+                app:icon="@drawable/play"
+                app:iconSize="30dp"
+                app:iconTint="#1A1818"/>
+
+            <EditText
+                android:id="@+id/edtPassarinho"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:hint="Digite a palavra"
+                android:textSize="16sp"
+                android:layout_marginStart="10dp"/>
+        </LinearLayout>
+
+        <!-- PRESENTEAR -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:layout_marginBottom="12dp">
+
+            <ImageView
+                android:id="@+id/imgPresentear"
+                android:layout_width="70dp"
+                android:layout_height="70dp"
+                android:src="@drawable/presentear"/>
+
+            <Button
+                android:id="@+id/btnPresentear"
+                android:layout_width="72dp"
+                android:layout_height="55dp"
+                android:backgroundTint="#A8E6A3"
+                android:layout_marginStart="10dp"
+                app:icon="@drawable/play"
+                app:iconSize="30dp"
+                app:iconTint="#1A1818"/>
+
+            <EditText
+                android:id="@+id/edtPresentear"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:hint="Digite a palavra"
+                android:textSize="16sp"
+                android:layout_marginStart="10dp"/>
+        </LinearLayout>
+
+        <!-- UNIVERSO -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:layout_marginBottom="12dp">
+
+            <ImageView
+                android:id="@+id/imgUniverso"
+                android:layout_width="70dp"
+                android:layout_height="70dp"
+                android:src="@drawable/universo"/>
+
+            <Button
+                android:id="@+id/btnUniverso"
+                android:layout_width="72dp"
+                android:layout_height="55dp"
+                android:backgroundTint="#A8E6A3"
+                android:layout_marginStart="10dp"
+                app:icon="@drawable/play"
+                app:iconSize="30dp"
+                app:iconTint="#1A1818"/>
+
+            <EditText
+                android:id="@+id/edtUniverso"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:hint="Digite a palavra"
+                android:textSize="16sp"
+                android:layout_marginStart="10dp"/>
+        </LinearLayout>
+
+        <!-- CHOCOLATE -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:layout_marginBottom="12dp">
+
+            <ImageView
+                android:id="@+id/imgChocolate"
+                android:layout_width="70dp"
+                android:layout_height="70dp"
+                android:src="@drawable/chocolate"/>
+
+            <Button
+                android:id="@+id/btnChocolate"
+                android:layout_width="72dp"
+                android:layout_height="55dp"
+                android:backgroundTint="#A8E6A3"
+                android:layout_marginStart="10dp"
+                app:icon="@drawable/play"
+                app:iconSize="30dp"
+                app:iconTint="#1A1818"/>
+
+            <EditText
+                android:id="@+id/edtChocolate"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:hint="Digite a palavra"
+                android:textSize="16sp"
+                android:layout_marginStart="10dp"/>
+        </LinearLayout>
+
+        <!-- BRINCADEIRA -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:layout_marginBottom="12dp">
+
+            <ImageView
+                android:id="@+id/imgBrincadeira"
+                android:layout_width="70dp"
+                android:layout_height="70dp"
+                android:src="@drawable/brincadeira"/>
+
+            <Button
+                android:id="@+id/btnBrincadeira"
+                android:layout_width="72dp"
+                android:layout_height="55dp"
+                android:backgroundTint="#A8E6A3"
+                android:layout_marginStart="10dp"
+                app:icon="@drawable/play"
+                app:iconSize="30dp"
+                app:iconTint="#1A1818"/>
+
+            <EditText
+                android:id="@+id/edtBrincadeira"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:hint="Digite a palavra"
+                android:textSize="16sp"
+                android:layout_marginStart="10dp"/>
+        </LinearLayout>
+
+        <!-- ANIMADO -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:layout_marginBottom="24dp">
+
+            <ImageView
+                android:id="@+id/imgAnimado"
+                android:layout_width="70dp"
+                android:layout_height="70dp"
+                android:src="@drawable/animado"/>
+
+            <Button
+                android:id="@+id/btnAnimado"
+                android:layout_width="72dp"
+                android:layout_height="55dp"
+                android:backgroundTint="#A8E6A3"
+                android:layout_marginStart="10dp"
+                app:icon="@drawable/play"
+                app:iconSize="30dp"
+                app:iconTint="#1A1818"/>
+
+            <EditText
+                android:id="@+id/edtAnimado"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:hint="Digite a palavra"
+                android:textSize="16sp"
+                android:layout_marginStart="10dp"/>
+        </LinearLayout>
+
+        <!-- BOTÃO FINAL -->
+        <Button
+            android:id="@+id/btnVerificar3"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:backgroundTint="#A8E6A3"
+            android:text="Próxima etapa"
+            android:textColor="#0B0B0B"/>
+
+    </LinearLayout>
+</ScrollView>
